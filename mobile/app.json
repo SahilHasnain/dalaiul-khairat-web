@@ -18,7 +18,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.dalail"
+      "package": "com.dalail",
+      "versionCode": 2
     },
     "web": {
       "output": "static",
