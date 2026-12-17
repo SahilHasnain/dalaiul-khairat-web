@@ -17,7 +17,7 @@
       },
       "predictiveBackGestureEnabled": false,
       "package": "com.dalail",
-      "versionCode": 2
+      "versionCode": 3
     },
     "web": {
       "output": "static",
